@@ -1,5 +1,3 @@
-# Studies and tools using lists
-
 Recent studies, brower extensions, and tools that relying on fake-news lists.
 
 ## Studies
