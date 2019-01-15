@@ -1,4 +1,3 @@
-# Fake News site lists #
 This page links to lists of fake news sites published by:
 <ol>
   <li>BuzzFeed</li>
